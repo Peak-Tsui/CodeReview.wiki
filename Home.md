@@ -16,5 +16,5 @@ SaveTextRecord.cs中将路径写死了，所以没有D：盘的话就要修改�
 
 3. 选中代码中的函数点击命令，显示对话框，输入内容，确认后保存到D:\\CodeReview目录下
 
-
+[图文说明](http://www.cnblogs.com/xuf22/articles/5475279.html )
 
